@@ -1,5 +1,4 @@
-Welcome to the BeaconNetworkManagerDriver wiki!
-# BeaconNetworkManagerDriver
+# Introduction
 
 The BEACON-Network-Manager-Driver [BNMD], is a component designed to provide functionality to BNM as interface versus Openstacks cloud, via JCLOUDS Adapter, and for the reconstruction of the Network tables that will be sent to target BNA.
 All the interaction between BNMD and BNM, and between BNMD and BNAs are driven via http modeled as REST WS or REST WS invocation. 
